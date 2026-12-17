@@ -1,0 +1,28 @@
+{
+  "dataset_dir": "Dataset",
+  "augmented_dir": "Dataset_augmented",
+  "video_path": "Video/classroom.mp4",
+  "video_subjects_csv": "Video/video_subjects.csv",
+  "model_weights": "models/MobileFaceNet512_model.pth",
+  "insightface_root": "models/insightface",
+  "output_dir": "outputs",
+
+  "seed": 2026,
+  "n_seeds": 5,
+  "threads": 4,
+
+  "primary_detector": "det_10g",
+  "det_size": [640, 640],
+  "det_thresh": 0.5,
+  "primary_recognizer": "custom_bgr",
+  "cosine_threshold": 0.5,
+
+  "n_pos_pairs": 5000,
+  "n_neg_pairs": 5000,
+  "dev_identity_fraction": 0.3,
+  "n_bootstrap": 2000,
+
+  "video_enroll_images_per_student": 10,
+  "video_frame_stride": 3,
+  "video_min_frames_for_identified": 3
+}
